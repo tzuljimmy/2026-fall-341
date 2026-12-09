@@ -1,0 +1,2 @@
+-- clear any earlier copies of this part's tables
+DROP TABLE IF EXISTS exp_po_log, exp_receipt_line, exp_receiving_report, exp_supplier_bank, exp_po_line, exp_purchase_order, exp_item, exp_supplier CASCADE;
