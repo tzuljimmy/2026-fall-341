@@ -1,0 +1,5 @@
+-- the invoices dated November 2 only
+SELECT invoice_no, supplier, amount
+FROM exp_supplier_invoice
+WHERE invoice_date = DATE '2026-11-02'
+ORDER BY invoice_no;
